@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Batalha Naval</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="game">
+
+<header>
+<h1>BATALHA NAVAL</h1>
+<p class="tagline">
+Localize e afunde a frota inimiga antes que a munição acabe.
+</p>
+</header>
+
+
+<div class="layout">
+
+<div class="board-wrap">
+
+<div class="radar-sweep"></div>
+
+<div class="board" id="board"></div>
+
+</div>
+
+
+<aside class="panel">
+
+<div>
+<span class="stat-label">Munição</span>
+<span class="stat-value" id="ammo-value">20</span>
+</div>
+
+
+<div class="ships" id="ships-panel"></div>
+
+
+<p class="message" id="message">
+Escolha uma célula no tabuleiro para atirar.
+</p>
+
+
+<div class="actions">
+
+<button class="action" id="btn-giveup">
+Desistir
+</button>
+
+<button class="action primary" id="btn-restart">
+Reiniciar
+</button>
+
+</div>
+
+
+</aside>
+
+</div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
